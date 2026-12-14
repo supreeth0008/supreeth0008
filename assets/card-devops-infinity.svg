@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 312" width="560" height="312" role="img" aria-labelledby="t">
+<title id="t">devops-infinity: A four phase platform, built end to end.</title>
+<defs><linearGradient id="ca" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4cc9ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient><pattern id="cd" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#151d2b"/></pattern></defs>
+<rect width="560" height="312" fill="#04050a"/>
+<rect x="6" y="6" width="548" height="300" rx="8" fill="#080b13"/>
+<rect x="6" y="6" width="548" height="300" rx="8" fill="url(#cd)" opacity="0.5"/>
+<rect x="6" y="6" width="548" height="300" rx="8" fill="none" stroke="#22314a" stroke-width="1"/>
+<rect x="6" y="6" width="4" height="300" rx="2" fill="url(#ca)"/>
+<text x="30" y="40" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#7d90a8" letter-spacing="1.6">REPO 01</text>
+<line x1="30" y1="52" x2="530" y2="52" stroke="#151d2b" stroke-width="1"/>
+<text x="30" y="88" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="30" fill="#eef3fb" font-weight="700" letter-spacing="-0.4">devops-infinity</text>
+<text x="30" y="114" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" fill="#9fb2c8">A four phase platform, built end to end.</text>
+<line x1="30" y1="252" x2="530" y2="252" stroke="#151d2b" stroke-width="1"/>
+<text x="30" y="278" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#7d90a8">flask / docker / github actions / terraform</text>
+<path d="M520,270 h14 M529,265 l5,5 l-5,5" fill="none" stroke="#4cc9ff" stroke-width="1.4"/>
+<rect x="30" y="142" width="108" height="84" rx="6" fill="#0b1120" stroke="#22314a" stroke-width="1"/>
+<rect x="30" y="142" width="108" height="2" rx="1" fill="url(#ca)" opacity="0.45"/>
+<text x="42" y="164" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#4cc9ff" letter-spacing="1">01</text>
+<text x="42" y="188" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#eef3fb" font-weight="700">infra</text>
+<text x="42" y="208" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="9.5" fill="#7d90a8">AWS EC2, ECR</text>
+<path d="M143,179.5 L150.7,184 L143,188.5 Z" fill="#3f6a8c"/>
+<rect x="158" y="142" width="108" height="84" rx="6" fill="#0b1120" stroke="#22314a" stroke-width="1"/>
+<rect x="158" y="142" width="108" height="2" rx="1" fill="url(#ca)" opacity="0.60"/>
+<text x="170" y="164" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#4cc9ff" letter-spacing="1">02</text>
+<text x="170" y="188" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#eef3fb" font-weight="700">observe</text>
+<text x="170" y="208" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="9.5" fill="#7d90a8">Civo K3s</text>
+<path d="M271,179.5 L278.6,184 L271,188.5 Z" fill="#3f6a8c"/>
+<rect x="286" y="142" width="108" height="84" rx="6" fill="#0b1120" stroke="#22314a" stroke-width="1"/>
+<rect x="286" y="142" width="108" height="2" rx="1" fill="url(#ca)" opacity="0.75"/>
+<text x="298" y="164" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#4cc9ff" letter-spacing="1">03</text>
+<text x="298" y="188" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#eef3fb" font-weight="700">release</text>
+<text x="298" y="208" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="9.5" fill="#7d90a8">Argo CD</text>
+<path d="M399,179.5 L406.6,184 L399,188.5 Z" fill="#3f6a8c"/>
+<rect x="414" y="142" width="108" height="84" rx="6" fill="#0b1120" stroke="#22314a" stroke-width="1"/>
+<rect x="414" y="142" width="108" height="2" rx="1" fill="url(#ca)" opacity="0.90"/>
+<text x="426" y="164" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#4cc9ff" letter-spacing="1">04</text>
+<text x="426" y="188" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#eef3fb" font-weight="700">chaos</text>
+<text x="426" y="208" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="9.5" fill="#7d90a8">LitmusChaos</text>
+</svg>

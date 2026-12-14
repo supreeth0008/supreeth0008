@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 312" width="560" height="312" role="img" aria-labelledby="t">
+<title id="t">canguard: Edge fault detection on automotive CAN telemetry.</title>
+<defs><linearGradient id="ca" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4cc9ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient><pattern id="cd" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#151d2b"/></pattern></defs>
+<rect width="560" height="312" fill="#04050a"/>
+<rect x="6" y="6" width="548" height="300" rx="8" fill="#080b13"/>
+<rect x="6" y="6" width="548" height="300" rx="8" fill="url(#cd)" opacity="0.5"/>
+<rect x="6" y="6" width="548" height="300" rx="8" fill="none" stroke="#22314a" stroke-width="1"/>
+<rect x="6" y="6" width="4" height="300" rx="2" fill="url(#ca)"/>
+<text x="30" y="40" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#7d90a8" letter-spacing="1.6">REPO 03</text>
+<line x1="30" y1="52" x2="530" y2="52" stroke="#151d2b" stroke-width="1"/>
+<text x="30" y="88" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="30" fill="#eef3fb" font-weight="700" letter-spacing="-0.4">canguard</text>
+<text x="30" y="114" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" fill="#9fb2c8">Edge fault detection on automotive CAN telemetry.</text>
+<line x1="30" y1="252" x2="530" y2="252" stroke="#151d2b" stroke-width="1"/>
+<text x="30" y="278" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#7d90a8">c99 / can bus / no dependencies</text>
+<path d="M520,270 h14 M529,265 l5,5 l-5,5" fill="none" stroke="#4cc9ff" stroke-width="1.4"/>
+<rect x="30" y="140" width="500" height="96" rx="4" fill="#0b1120" stroke="#151d2b" stroke-width="1"/>
+<line x1="80" y1="140" x2="80" y2="236" stroke="#121a26" stroke-width="1"/>
+<line x1="130" y1="140" x2="130" y2="236" stroke="#121a26" stroke-width="1"/>
+<line x1="180" y1="140" x2="180" y2="236" stroke="#121a26" stroke-width="1"/>
+<line x1="230" y1="140" x2="230" y2="236" stroke="#121a26" stroke-width="1"/>
+<line x1="280" y1="140" x2="280" y2="236" stroke="#121a26" stroke-width="1"/>
+<line x1="330" y1="140" x2="330" y2="236" stroke="#121a26" stroke-width="1"/>
+<line x1="380" y1="140" x2="380" y2="236" stroke="#121a26" stroke-width="1"/>
+<line x1="430" y1="140" x2="430" y2="236" stroke="#121a26" stroke-width="1"/>
+<line x1="480" y1="140" x2="480" y2="236" stroke="#121a26" stroke-width="1"/>
+<line x1="30" y1="172" x2="530" y2="172" stroke="#121a26" stroke-width="1"/>
+<line x1="30" y1="204" x2="530" y2="204" stroke="#121a26" stroke-width="1"/>
+<path d="M30,200 L60,200 L66,168 L72,168 L78,200 L104,200 L110,214 L116,214 L122,200 L170,200 L176,176 L182,176 L188,200 L222,200 L228,224 L234,224 L240,200 L300,200 L306,162 L312,162 L318,200 L352,200 L358,210 L364,210 L370,200 L412,200 L418,182 L424,182 L430,200 L530,200" fill="none" stroke="#4cc9ff" stroke-width="2" stroke-linejoin="round"/>
+<line x1="30" y1="200" x2="530" y2="200" stroke="#22405a" stroke-width="1" stroke-dasharray="2 6"/>
+<line x1="300" y1="140" x2="300" y2="236" stroke="#a855f7" stroke-width="1" stroke-dasharray="3 5"/>
+<circle cx="300" cy="162" r="4" fill="#a855f7"/>
+<text x="308" y="156" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10" fill="#a855f7">fault 01</text>
+<line x1="222" y1="140" x2="222" y2="236" stroke="#a855f7" stroke-width="1" stroke-dasharray="3 5"/>
+<circle cx="222" cy="224" r="4" fill="#a855f7"/>
+<text x="230" y="232" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10" fill="#a855f7">fault 02</text>
+<text x="30" y="242" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#7d90a8" letter-spacing="0.4">57 parameter network  //  dependency free c99</text>
+</svg>

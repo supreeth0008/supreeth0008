@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 312" width="560" height="312" role="img" aria-labelledby="t">
+<title id="t">supreeth_webhook_engine: Signed webhooks, routed and retried.</title>
+<defs><linearGradient id="ca" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4cc9ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient><pattern id="cd" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#151d2b"/></pattern></defs>
+<rect width="560" height="312" fill="#04050a"/>
+<rect x="6" y="6" width="548" height="300" rx="8" fill="#080b13"/>
+<rect x="6" y="6" width="548" height="300" rx="8" fill="url(#cd)" opacity="0.5"/>
+<rect x="6" y="6" width="548" height="300" rx="8" fill="none" stroke="#22314a" stroke-width="1"/>
+<rect x="6" y="6" width="4" height="300" rx="2" fill="url(#ca)"/>
+<text x="30" y="40" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#7d90a8" letter-spacing="1.6">REPO 04</text>
+<line x1="30" y1="52" x2="530" y2="52" stroke="#151d2b" stroke-width="1"/>
+<text x="30" y="88" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="30" fill="#eef3fb" font-weight="700" letter-spacing="-0.4">supreeth_webhook_engine</text>
+<text x="30" y="114" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" fill="#9fb2c8">Signed webhooks, routed and retried.</text>
+<line x1="30" y1="252" x2="530" y2="252" stroke="#151d2b" stroke-width="1"/>
+<text x="30" y="278" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#7d90a8">node / express / hmac-sha256</text>
+<path d="M520,270 h14 M529,265 l5,5 l-5,5" fill="none" stroke="#4cc9ff" stroke-width="1.4"/>
+<rect x="30" y="140" width="500" height="96" rx="4" fill="#0b1120" stroke="#151d2b" stroke-width="1"/>
+<rect x="30" y="155" width="62" height="34" rx="5" fill="#080b13" stroke="#22314a" stroke-width="1"/>
+<text x="61.0" y="176" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#eef3fb" text-anchor="middle">POST</text>
+<path d="M96,168 L102.8,172 L96,176 Z" fill="#3f6a8c"/>
+<rect x="108" y="155" width="126" height="34" rx="5" fill="#080b13" stroke="#22314a" stroke-width="1"/>
+<text x="171.0" y="176" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#eef3fb" text-anchor="middle">hmac verify</text>
+<path d="M238,168 L244.8,172 L238,176 Z" fill="#3f6a8c"/>
+<rect x="250" y="155" width="66" height="34" rx="5" fill="#080b13" stroke="#22314a" stroke-width="1"/>
+<text x="283.0" y="176" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#eef3fb" text-anchor="middle">route</text>
+<path d="M320,168 L326.8,172 L320,176 Z" fill="#3f6a8c"/>
+<rect x="332" y="155" width="66" height="34" rx="5" fill="#080b13" stroke="#22314a" stroke-width="1"/>
+<text x="365.0" y="176" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#eef3fb" text-anchor="middle">retry</text>
+<path d="M365,190 v24 h-82 v-8" fill="none" stroke="#3f6a8c" stroke-width="1.2" stroke-dasharray="3 4"/>
+<path d="M283,198.4 L289.1,202 L283,205.6 Z" fill="#3f6a8c"/>
+<text x="324" y="227" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="9.5" fill="#7d90a8" text-anchor="middle">backoff</text>
+<text x="171" y="208" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#7d90a8" text-anchor="middle">timing safe compare</text>
+</svg>
