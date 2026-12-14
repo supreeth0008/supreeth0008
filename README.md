@@ -35,14 +35,14 @@ Smaller repo: [wisecow-k8s-tls](https://github.com/supreeth0008/wisecow-k8s-tls)
 
 ## How I work
 
-I learn by breaking a cluster on purpose, then fixing it properly.
-I write the runbook while the incident is still fresh.
-I would rather hand over a boring system that stays up than a clever one that needs me.
+I learn by breaking a cluster on purpose, then fixing it properly.  
+I write the runbook while the incident is still fresh.  
+I would rather hand over a boring system that stays up than a clever one that needs me.  
 If AI helped with a design, I say so in the repo.
 
 ## Contact
 
-Email: [csbhatt719@gmail.com](mailto:csbhatt719@gmail.com)
-Portfolio: [supreeth0008.github.io/portfolio](https://supreeth0008.github.io/portfolio/)
-LinkedIn: [supreeth-bhat-701525314](https://www.linkedin.com/in/supreeth-bhat-701525314)
+Email: [csbhatt719@gmail.com](mailto:csbhatt719@gmail.com)  
+Portfolio: [supreeth0008.github.io/portfolio](https://supreeth0008.github.io/portfolio/)  
+LinkedIn: [supreeth-bhat-701525314](https://www.linkedin.com/in/supreeth-bhat-701525314)  
 Phone: +91 8310007630
