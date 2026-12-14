@@ -1,128 +1,48 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/supreeth0008/supreeth0008/main/assets/profile.png" width="180" style="border-radius: 24px;" alt="Supreeth Bhat">
+  <img src="assets/hero.svg" alt="Supreeth Bhat, cloud and DevOps engineer, Bengaluru, India">
 </p>
 
-<h1 align="center">Supreeth Bhat</h1>
-<p align="center">
-  <b>Cloud & DevOps Engineer</b> from Tumkur, Karnataka
-</p>
+Cloud and DevOps engineer in Bengaluru, Karnataka. I build the platform, the pipelines and the monitoring, then I break it on purpose to see what holds.
 
-<p align="center">
-  <a href="mailto:csbhatt719@gmail.com"><img src="https://img.shields.io/badge/Email-csbhatt719@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/supreeth0008"><img src="https://img.shields.io/badge/GitHub-supreeth0008-181717?style=flat-square&logo=github&logoColor=white"></a>
-  <img src="https://img.shields.io/badge/Location-Tumkur,%20Karnataka-10b981?style=flat-square">
-  <img src="https://img.shields.io/badge/Phone-+91%208310007630-0056b3?style=flat-square">
-</p>
+## Nexus
 
 <p align="center">
-  <a href="https://supreeth0008.github.io/supreeth-portfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Live-06b6d4?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <img src="assets/nexus-loop.svg" alt="The Nexus loop: observe, detect, diagnose, propose, validate, apply, verify, with Prometheus, analyzers, OpenTofu, OPA, Argo CD and health checks on it">
 </p>
 
----
+A control plane for Kubernetes and multi-cloud incidents: Python and FastAPI, OpenTofu, OPA policy checks. Five analyzers read the cluster. It proposes a fix, validates it against policy, applies it through GitOps and then checks that the cluster actually recovered. Part of the reasoning is AI assisted. I say that in the repo and I say it here.
 
-### About
+[Read the repo](https://github.com/supreeth0008/nexus)
 
-I am a Cloud and DevOps-focused engineer currently pursuing my MCA at S-VYASA University (2025-2027). I build infrastructure that is reliable, observable, and easy to hand over. I learn by breaking things, fixing them properly, and documenting the process so the next engineer does not have to suffer.
+## What I have built
 
-I grew up in Tumkur, studied at Sree Siddaganga College (BSc, CGPA 8.2), and I am currently focused on Terraform, Docker, Kubernetes, ArgoCD, and observability stacks. I am not the loudest person in the room, but I am usually the one making sure the server is running while everyone else is presenting.
+- [devops-infinity](https://github.com/supreeth0008/devops-infinity): a four phase platform, built end to end. Flask, Docker and GitHub Actions on AWS EC2 and ECR with Terraform, then Civo K3s with Prometheus, Grafana Cloud and HPA, then Argo CD and Argo Rollouts canary with SonarCloud and Trivy, then OpenTelemetry and Jaeger tracing, LitmusChaos and Vault.
+- [canguard](https://github.com/supreeth0008/canguard): edge fault detection on automotive CAN telemetry. A 57 parameter network with inference in dependency free C99, and a live demo in the browser.
+- [supreeth_webhook_engine](https://github.com/supreeth0008/supreeth_webhook_engine): Node and Express webhook engine. HMAC-SHA256 signatures with a timing safe compare, payload routing and retries.
+- [cloud-devops-roadmap](https://github.com/supreeth0008/cloud-devops-roadmap): an interactive visual roadmap for cloud and DevOps topics, Vite and vanilla JavaScript.
 
-**Current focus:** Infrastructure as Code, GitOps, containerization, and cloud-native automation.
+I led the technical side of the NEXORA TechSprint 2K26 event portal: Flask, Gunicorn and SQLite in WAL mode, one worker with eight threads, 80 plus teams registering. 320 people hit it at once, 910 timed requests, zero failures.
 
-**Portfolio:** https://supreeth0008.github.io/supreeth-portfolio/
+Smaller repo: [wisecow-k8s-tls](https://github.com/supreeth0008/wisecow-k8s-tls) runs a containerised app on Kubernetes with TLS, cert-manager, a GHCR CI push and a kind based deploy. It started as a hiring assignment, so I keep it small.
 
----
+## Now
 
-### Featured Project: DevOps Infinity Platform
+- Technical writing intern at Selfhost.dev, remote and unpaid, since December 2026. I write about managed databases and app hosting.
+- MCA at S-VYASA University, Bengaluru, 2025 to 2027, CGPA 8.94.
+- BSc in Physics and Computer Science, Sree Siddaganga College, Tumkur, 2022 to 2025, 8.2 CGPA.
+- Studying for an AWS certification. I do not hold one yet.
+- No paid engineering role yet. Open to cloud, DevOps and SRE roles.
 
-I built a complete 4-phase production-grade DevOps platform from scratch:
+## How I work
 
-| Phase | Focus | Stack |
-|-------|-------|-------|
-| **Phase 1** | Foundation | Flask, Docker, GitHub Actions, Terraform, AWS EC2/ECR |
-| **Phase 2** | Intermediate | Kubernetes (Civo K3s), Prometheus, Grafana Cloud, HPA |
-| **Phase 3** | Advanced | ArgoCD, Argo Rollouts, Canary Deployments, SonarCloud, Trivy |
-| **Phase 4** | FAANG Level | Jaeger, OpenTelemetry, LitmusChaos, HashiCorp Vault |
+I learn by breaking a cluster on purpose, then fixing it properly.
+I write the runbook while the incident is still fresh.
+I would rather hand over a boring system that stays up than a clever one that needs me.
+If AI helped with a design, I say so in the repo.
 
-> [View the full repository](https://github.com/supreeth0008/devops-infinity)
+## Contact
 
----
-
-### Tech Stack
-
-**Cloud & Infrastructure**
-<br>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white">
-<img src="https://img.shields.io/badge/Civo-2D9CDB?style=for-the-badge&logo=civo&logoColor=white">
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white">
-<img src="https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnu-bash&logoColor=white">
-
-**GitOps & CI/CD**
-<br>
-<img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-
-**Observability & Security**
-<br>
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white">
-<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white">
-<img src="https://img.shields.io/badge/Vault-FFEC6E?style=for-the-badge&logo=vault&logoColor=black">
-<img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white">
-<img src="https://img.shields.io/badge/Jaeger-66CFE3?style=for-the-badge&logo=jaeger&logoColor=black">
-
-**Languages & Frameworks**
-<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white">
-
-**Tools**
-<br>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=supreeth0008&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=supreeth0008&layout=compact&theme=radical&hide_border=true&langs_count=8" height="165">
-</p>
-
----
-
-### Other Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Cloud DevOps Roadmap](https://github.com/supreeth0008/cloud-devops-roadmap) | Interactive visual learning roadmap for Cloud and DevOps | JavaScript, Vite, HTML, CSS |
-| [Webhook Engine](https://github.com/supreeth0008/supreeth_webhook_engine) | Lightweight webhook processor with HMAC | Node.js, Express, Crypto |
-
----
-
-### Certifications & Achievements
-
-- **5-Day IoT Workshop** — Hands-on sensor interfacing, embedded programming, and cloud integration for IoT devices
-- **IoT Hackathon Participant** — Built and demonstrated a working IoT prototype in a competitive environment
-- **Tech Heist Event Operations** — Managed end-to-end operations for a 5-round elimination tech competition with 200+ participants
-
----
-
-### Contact
-
-- **Email:** [csbhatt719@gmail.com](mailto:csbhatt719@gmail.com)
-- **Phone:** +91 8310007630
-- **Location:** Tumkur, Karnataka, India
-- **Open to:** Remote roles and relocation
-- **Portfolio:** https://supreeth0008.github.io/supreeth-portfolio/
-
-> I reply faster than your average CI/CD pipeline.
-
----
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=supreeth0008&style=flat-square&color=06b6d4" alt="Profile views">
-</p>
+Email: [csbhatt719@gmail.com](mailto:csbhatt719@gmail.com)
+Portfolio: [supreeth0008.github.io/portfolio](https://supreeth0008.github.io/portfolio/)
+LinkedIn: [supreeth-bhat-701525314](https://www.linkedin.com/in/supreeth-bhat-701525314)
+Phone: +91 8310007630
