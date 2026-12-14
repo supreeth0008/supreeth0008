@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 164" width="1000" height="164" role="img" aria-labelledby="t">
+<title id="t">Measured numbers: 80 plus teams on the NEXORA portal, 320 concurrent users, 910 timed requests, zero failures, four devops-infinity phases, five Nexus analyzers.</title>
+<defs><linearGradient id="na" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4cc9ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs>
+<rect width="1000" height="164" fill="#04050a"/>
+<rect x="6" y="6" width="988" height="152" rx="8" fill="#080b13" stroke="#22314a" stroke-width="1"/>
+<rect x="6" y="6" width="988" height="2" rx="1" fill="url(#na)" opacity="0.8"/>
+<text x="88.3" y="74" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="42" fill="#eef3fb" text-anchor="middle" font-weight="700" letter-spacing="-1">80+</text>
+<text x="88.3" y="100" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#7d90a8" text-anchor="middle" letter-spacing="1.1">TEAMS ON PORTAL</text>
+<line x1="79.3" y1="112" x2="97.3" y2="112" stroke="#2b4a66" stroke-width="1"/>
+<text x="253.0" y="74" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="42" fill="#eef3fb" text-anchor="middle" font-weight="700" letter-spacing="-1">320</text>
+<text x="253.0" y="100" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#7d90a8" text-anchor="middle" letter-spacing="1.1">CONCURRENT USERS</text>
+<line x1="244.0" y1="112" x2="262.0" y2="112" stroke="#2b4a66" stroke-width="1"/>
+<line x1="170.7" y1="30" x2="170.7" y2="118" stroke="#151d2b" stroke-width="1"/>
+<text x="417.7" y="74" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="42" fill="#eef3fb" text-anchor="middle" font-weight="700" letter-spacing="-1">910</text>
+<text x="417.7" y="100" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#7d90a8" text-anchor="middle" letter-spacing="1.1">TIMED REQUESTS</text>
+<line x1="408.7" y1="112" x2="426.7" y2="112" stroke="#2b4a66" stroke-width="1"/>
+<line x1="335.3" y1="30" x2="335.3" y2="118" stroke="#151d2b" stroke-width="1"/>
+<text x="582.3" y="74" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="42" fill="#4cc9ff" text-anchor="middle" font-weight="700" letter-spacing="-1">0</text>
+<text x="582.3" y="100" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#7d90a8" text-anchor="middle" letter-spacing="1.1">FAILURES</text>
+<line x1="573.3" y1="112" x2="591.3" y2="112" stroke="#2b4a66" stroke-width="1"/>
+<line x1="500.0" y1="30" x2="500.0" y2="118" stroke="#151d2b" stroke-width="1"/>
+<text x="747.0" y="74" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="42" fill="#eef3fb" text-anchor="middle" font-weight="700" letter-spacing="-1">4</text>
+<text x="747.0" y="100" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#7d90a8" text-anchor="middle" letter-spacing="1.1">PIPELINE PHASES</text>
+<line x1="738.0" y1="112" x2="756.0" y2="112" stroke="#2b4a66" stroke-width="1"/>
+<line x1="664.7" y1="30" x2="664.7" y2="118" stroke="#151d2b" stroke-width="1"/>
+<text x="911.7" y="74" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="42" fill="#eef3fb" text-anchor="middle" font-weight="700" letter-spacing="-1">5</text>
+<text x="911.7" y="100" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#7d90a8" text-anchor="middle" letter-spacing="1.1">NEXUS ANALYZERS</text>
+<line x1="902.7" y1="112" x2="920.7" y2="112" stroke="#2b4a66" stroke-width="1"/>
+<line x1="829.3" y1="30" x2="829.3" y2="118" stroke="#151d2b" stroke-width="1"/>
+<line x1="6" y1="126" x2="994" y2="126" stroke="#151d2b" stroke-width="1"/>
+<text x="500.0" y="148" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="10" fill="#7d90a8" text-anchor="middle" letter-spacing="0.6">portal numbers from the NEXORA TechSprint 2K26 load test, the rest from the repos</text>
+</svg>
