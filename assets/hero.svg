@@ -1,39 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t">
-  <title id="t">Supreeth Bhat, cloud and DevOps engineer, Bengaluru, India</title>
-  <defs>
-    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4cc9ff"/>
-      <stop offset="1" stop-color="#a855f7"/>
-    </linearGradient>
-    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#4cc9ff" stop-opacity="0"/>
-      <stop offset=".45" stop-color="#4cc9ff" stop-opacity=".85"/>
-      <stop offset="1" stop-color="#a855f7" stop-opacity=".85"/>
-    </linearGradient>
-  </defs>
-
-  <rect width="1200" height="320" fill="#04050a"/>
-  <rect x="20" y="20" width="1160" height="280" rx="8" fill="#080b13" stroke="#151d2b" stroke-width="2"/>
-  <rect x="20" y="20" width="6" height="280" fill="url(#bar)"/>
-
-  <!-- corner marks -->
-  <g stroke="#22314a" stroke-width="2" fill="none">
-    <path d="M1160 44 h20 M1160 44 v20"/>
-    <path d="M1160 276 h20 M1160 276 v-20"/>
-  </g>
-
-  <!-- monitoring trace, decorative -->
-  <polyline points="930,104 972,104 984,80 996,124 1008,66 1020,130 1032,104 1086,104"
-            fill="none" stroke="url(#trace)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="1110" cy="104" r="5" fill="#4cc9ff"/>
-  <circle cx="1110" cy="104" r="14" fill="none" stroke="#4cc9ff" stroke-opacity=".35" stroke-width="2"/>
-
-  <text x="64" y="102" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace"
-        font-size="30" letter-spacing="5" fill="#4cc9ff">CLOUD &#183; DEVOPS &#183; SRE</text>
-
-  <text x="62" y="196" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="100" font-weight="700" letter-spacing="-1" fill="#eef3fb">SUPREETH BHAT</text>
-
-  <text x="64" y="252" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="36" fill="#b9c8dc">Cloud and DevOps engineer, Bengaluru, India.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" role="img" aria-labelledby="t">
+<title id="t">Supreeth Bhat. Cloud and DevOps engineer in Bengaluru. Platform, pipelines, monitoring, incident response.</title>
+<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4cc9ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient><linearGradient id="name" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9dcef"/></linearGradient><radialGradient id="glowc" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4cc9ff" stop-opacity="0.20"/><stop offset="1" stop-color="#4cc9ff" stop-opacity="0"/></radialGradient><radialGradient id="glowv" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#a855f7" stop-opacity="0.12"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient><linearGradient id="trace" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4cc9ff" stop-opacity="0.15"/><stop offset="0.5" stop-color="#4cc9ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1a2436"/></pattern><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#101828" stroke-width="1"/></pattern><pattern id="grid4" width="160" height="160" patternUnits="userSpaceOnUse"><path d="M160 0H0V160" fill="none" stroke="#1a2536" stroke-width="1"/></pattern></defs>
+<rect width="1000" height="440" fill="#04050a"/>
+<rect x="12" y="12" width="976" height="416" rx="10" fill="#080b13"/>
+<rect x="12" y="12" width="976" height="416" rx="10" fill="url(#dots)" opacity="0.55"/>
+<rect x="12" y="12" width="976" height="416" fill="url(#grid)"/>
+<rect x="12" y="12" width="976" height="416" fill="url(#grid4)"/>
+<rect x="12" y="12" width="976" height="416" rx="10" fill="none" stroke="#22314a" stroke-width="1"/>
+<ellipse cx="290" cy="180" rx="320" ry="132" fill="url(#glowc)"/>
+<ellipse cx="900" cy="40" rx="300" ry="300" fill="url(#glowv)"/>
+<g stroke="#4cc9ff" stroke-width="1.6" fill="none" opacity="0.85"><path d="M40 40 h-16 M40 40 v16"/><path d="M960 40 h16 M960 40 v16"/><path d="M960 400 h16 M960 400 v-16"/><path d="M40 400 h-16 M40 400 v-16"/></g>
+<rect x="48" y="74" width="8" height="8" fill="#4cc9ff"/>
+<text x="66" y="84" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#4cc9ff" letter-spacing="4.5">CLOUD / DEVOPS / SRE</text>
+<text x="952" y="84" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#7d90a8" text-anchor="end" letter-spacing="0.3">github.com/supreeth0008</text>
+<text x="46" y="186" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="74" fill="url(#name)" font-weight="700" letter-spacing="-1">SUPREETH BHAT</text>
+<rect x="48" y="200" width="176" height="3" fill="url(#accent)"/>
+<text x="48" y="244" font-family="'Space Grotesk','DejaVu Sans',Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#9fb2c8">Cloud and DevOps engineer in Bengaluru.</text>
+<text x="48" y="274" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="14.5" fill="#7d90a8">platform  pipelines  monitoring  incident response</text>
+<rect x="48" y="300" width="139" height="30" rx="15.0" fill="#0b1120" stroke="#22314a" stroke-width="1"/><circle cx="63" cy="315.0" r="3.5" fill="#4cc9ff"/><text x="74" y="319.86" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13.5" fill="#9fb2c8">BENGALURU, IN</text>
+<rect x="197" y="300" width="139" height="30" rx="15.0" fill="#0b1120" stroke="#22314a" stroke-width="1"/><circle cx="212" cy="315.0" r="3.5" fill="#a855f7"/><text x="223.3" y="319.86" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13.5" fill="#9fb2c8">MCA 2025-2027</text>
+<rect x="347" y="300" width="172" height="30" rx="15.0" fill="#0b1120" stroke="#22314a" stroke-width="1"/><circle cx="362" cy="315.0" r="3.5" fill="#4cc9ff"/><text x="372.6" y="319.86" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13.5" fill="#9fb2c8">OPEN TO SRE ROLES</text>
+<g><circle cx="800" cy="166" r="86" fill="none" stroke="#22314a" stroke-width="1" stroke-dasharray="2 8"/>
+<line x1="800" y1="166" x2="682" y2="108" stroke="#2b4a66" stroke-width="1.2"/>
+<line x1="800" y1="166" x2="930" y2="126" stroke="#2b4a66" stroke-width="1.2"/>
+<line x1="800" y1="166" x2="938" y2="214" stroke="#2b4a66" stroke-width="1.2"/>
+<line x1="800" y1="166" x2="700" y2="238" stroke="#2b4a66" stroke-width="1.2"/>
+<line x1="800" y1="166" x2="806" y2="256" stroke="#2b4a66" stroke-width="1.2"/>
+<circle cx="682" cy="108" r="6" fill="#0b1120" stroke="#4cc9ff" stroke-width="1.8"/>
+<text x="682" y="96" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#7d90a8" text-anchor="middle">ci</text>
+<circle cx="930" cy="126" r="6" fill="#0b1120" stroke="#a855f7" stroke-width="1.8"/>
+<text x="930" y="114" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#7d90a8" text-anchor="middle">cd</text>
+<circle cx="938" cy="214" r="6" fill="#0b1120" stroke="#4cc9ff" stroke-width="1.8"/>
+<text x="938" y="234" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#7d90a8" text-anchor="middle">obs</text>
+<circle cx="700" cy="238" r="6" fill="#0b1120" stroke="#a855f7" stroke-width="1.8"/>
+<text x="700" y="258" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#7d90a8" text-anchor="middle">sec</text>
+<circle cx="806" cy="256" r="6" fill="#0b1120" stroke="#4cc9ff" stroke-width="1.8"/>
+<text x="806" y="276" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#7d90a8" text-anchor="middle">chaos</text>
+<circle cx="800" cy="166" r="27" fill="#0b1120" stroke="url(#accent)" stroke-width="1.6"/>
+<circle cx="800" cy="166" r="35" fill="none" stroke="#4cc9ff" stroke-opacity="0.22" stroke-width="1"/>
+<text x="800" y="170.5" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#eef3fb" text-anchor="middle" letter-spacing="1">CORE</text></g>
+<polyline points="660,344 690,344 702,326 714,358 726,338 738,344 760,344 770,316 778,372 786,300 794,366 802,344 838,344 850,330 862,352 874,344 910,344 922,328 936,344 952,344" fill="none" stroke="url(#trace)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="660" y1="344" x2="952" y2="344" stroke="#22314a" stroke-width="1" stroke-dasharray="1 6" opacity="0.7"/>
+<line x1="660" y1="300" x2="952" y2="300" stroke="#a855f7" stroke-opacity=".35" stroke-width="1" stroke-dasharray="4 6"/>
+<circle cx="786" cy="300" r="4" fill="#4cc9ff"/><circle cx="786" cy="300" r="11" fill="none" stroke="#4cc9ff" stroke-opacity="0.35" stroke-width="1.4"/>
+<text x="660" y="318" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#7d90a8">p99</text>
+<text x="952" y="318" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#4cc9ff" text-anchor="end">ok</text>
+<line x1="48" y1="392" x2="952" y2="392" stroke="#22314a" stroke-width="1"/>
+<line x1="48.0" y1="392" x2="48.0" y2="386" stroke="#2b4a66" stroke-width="1"/>
+<line x1="72.3" y1="392" x2="72.3" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="96.6" y1="392" x2="96.6" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="120.9" y1="392" x2="120.9" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="145.2" y1="392" x2="145.2" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="169.5" y1="392" x2="169.5" y2="386" stroke="#2b4a66" stroke-width="1"/>
+<line x1="193.8" y1="392" x2="193.8" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="218.1" y1="392" x2="218.1" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="242.4" y1="392" x2="242.4" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="266.7" y1="392" x2="266.7" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="291.0" y1="392" x2="291.0" y2="386" stroke="#2b4a66" stroke-width="1"/>
+<line x1="315.3" y1="392" x2="315.3" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="339.6" y1="392" x2="339.6" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="363.9" y1="392" x2="363.9" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="388.2" y1="392" x2="388.2" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="412.5" y1="392" x2="412.5" y2="386" stroke="#2b4a66" stroke-width="1"/>
+<line x1="436.8" y1="392" x2="436.8" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="461.1" y1="392" x2="461.1" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="485.4" y1="392" x2="485.4" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="509.7" y1="392" x2="509.7" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="534.0" y1="392" x2="534.0" y2="386" stroke="#2b4a66" stroke-width="1"/>
+<line x1="558.3" y1="392" x2="558.3" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="582.6" y1="392" x2="582.6" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="606.9" y1="392" x2="606.9" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="631.2" y1="392" x2="631.2" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="655.5" y1="392" x2="655.5" y2="386" stroke="#2b4a66" stroke-width="1"/>
+<line x1="679.8" y1="392" x2="679.8" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="704.1" y1="392" x2="704.1" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="728.4" y1="392" x2="728.4" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="752.7" y1="392" x2="752.7" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="777.0" y1="392" x2="777.0" y2="386" stroke="#2b4a66" stroke-width="1"/>
+<line x1="801.3" y1="392" x2="801.3" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="825.6" y1="392" x2="825.6" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="849.9" y1="392" x2="849.9" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="874.2" y1="392" x2="874.2" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="898.5" y1="392" x2="898.5" y2="386" stroke="#2b4a66" stroke-width="1"/>
+<line x1="922.8" y1="392" x2="922.8" y2="389" stroke="#22314a" stroke-width="1"/>
+<line x1="947.1" y1="392" x2="947.1" y2="389" stroke="#22314a" stroke-width="1"/>
+<text x="48" y="414" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#7d90a8">12.9716 N / 77.5946 E</text>
+<text x="500" y="414" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#7d90a8" text-anchor="middle">profile  //  rev 2026.12</text>
+<text x="952" y="414" font-family="'JetBrains Mono','DejaVu Sans Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#4cc9ff" text-anchor="end" letter-spacing="2">BLR</text>
 </svg>
