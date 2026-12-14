@@ -6,10 +6,15 @@ I build the platform, the pipelines and the monitoring around them. Then I break
 
 ## What I built
 
-|  |  |
-|:--:|:--:|
-| [<img src="assets/card-devops-infinity.svg" width="430" alt="devops-infinity: a four phase platform, built end to end">](https://github.com/supreeth0008/devops-infinity) | [<img src="assets/card-nexus.svg" width="430" alt="nexus: incident response control plane for Kubernetes">](https://github.com/supreeth0008/nexus) |
-| [<img src="assets/card-canguard.svg" width="430" alt="canguard: edge fault detection on automotive CAN telemetry">](https://github.com/supreeth0008/canguard) | [<img src="assets/card-webhook.svg" width="430" alt="supreeth_webhook_engine: signed webhooks, routed and retried">](https://github.com/supreeth0008/supreeth_webhook_engine) |
+<p align="center">
+  <a href="https://github.com/supreeth0008/devops-infinity"><img src="assets/card-devops-infinity.svg" width="410" alt="devops-infinity: a four phase platform, built end to end"></a>
+  <a href="https://github.com/supreeth0008/nexus"><img src="assets/card-nexus.svg" width="410" alt="nexus: incident response control plane for Kubernetes"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/supreeth0008/canguard"><img src="assets/card-canguard.svg" width="410" alt="canguard: edge fault detection on automotive CAN telemetry"></a>
+  <a href="https://github.com/supreeth0008/supreeth_webhook_engine"><img src="assets/card-webhook.svg" width="410" alt="supreeth_webhook_engine: signed webhooks, routed and retried"></a>
+</p>
 
 nexus is the one I keep going back to. A control plane for Kubernetes and multi-cloud incidents: Python and FastAPI, OpenTofu for the fixes, OPA before anything is applied. Five analyzers read the cluster. It proposes a fix, checks it against policy, applies it through GitOps, then checks that the cluster actually recovered. Part of the reasoning is AI assisted. I say that in the repo and I say it here.
 
